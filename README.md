@@ -107,7 +107,7 @@ Web Deployment
 💻 Installation
 Clone the repository
 
-git clone https://github.com/Navyareddy2005/Rising-Waters.git
+git clone https://github.com/sumahoney108/Rising-Waters
 Go to project folder
 
 cd Rising_Water
